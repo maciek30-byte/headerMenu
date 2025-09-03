@@ -1,0 +1,175 @@
+:root {
+    /* Primary Colors */
+    --dark-primary: rgb(30, 30, 30);
+    --menu-primary: rgba(18, 18, 18, 0.6);
+    --dark-secondary: #121212;
+    --dark-tertiary: rgb(27, 27, 27);
+    --default-background-dark: #1E1E1E;
+    --logo-color: #CBFE34;
+    
+    /* Surface Colors */
+    --surface-primary: #222222;
+    --surface-secondary: #2A2A2A;
+    --surface-tertiary: #333333;
+    
+    /* Text Colors */
+    --text-primary: #FFFFFF;
+    --text-secondary: #8B8B8B;
+    --text-accent: var(--logo-color);
+    --text-hover: #FDB35E;
+    
+    /* Border/Divider Colors */
+    --border-primary: #3E3E3E;
+    --border-secondary: rgba(255, 255, 255, 0.1);
+    
+    /* Interactive States */
+    --hover-overlay: rgba(255, 255, 255, 0.1);
+    --active-overlay: rgba(255, 255, 255, 0.2);
+    
+    /* Typography */
+    --font-primary: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --font-logo: 'Akira Expanded', -apple-system, Roboto, Helvetica, sans-serif;
+    
+    /* Component Specific */
+    --input-background: var(--dark-tertiary);
+    --dropdown-background: var(--dark-tertiary);
+    --dropdown-border: var(--border-primary);
+    
+    /* Spacing Scale */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+}
+
+/* Background Utilities */
+.bg-dark-primary { background-color: var(--dark-primary); }
+.bg-dark-secondary { background-color: var(--dark-secondary); }
+.bg-dark-tertiary { background-color: var(--dark-tertiary); }
+.bg-surface-primary { background-color: var(--surface-primary); }
+.bg-surface-secondary { background-color: var(--surface-secondary); }
+.bg-surface-tertiary { background-color: var(--surface-tertiary); }
+.bg-input { background-color: var(--input-background); }
+.bg-dropdown { background-color: var(--dropdown-background); }
+.bg-menu {}
+
+/* Text Utilities */
+.text-primary { color: var(--text-primary); }
+.text-secondary { color: var(--text-secondary); }
+.text-accent { color: var(--text-accent); }
+
+/* Border Utilities */
+.border-primary { border-color: var(--border-primary); }
+.border-secondary { border-color: var(--border-secondary); }
+.divide-primary { border-color: var(--border-primary); }
+
+/* Interactive Components */
+.btn-surface {
+    background-color: var(--surface-primary);
+    transition: background-color 0.2s ease;
+    border-radius: 0.375rem;
+}
+
+.btn-surface:hover {
+    background-color: var(--surface-tertiary);
+}
+
+.btn-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--surface-primary);
+    border-radius: 0.375rem;
+    transition: background-color 0.2s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-icon:hover {
+    background-color: var(--surface-tertiary);
+}
+
+.dropdown-menu {
+    background-color: var(--dropdown-background);
+    border: 1px solid var(--dropdown-border);
+    border-radius: 0.375rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.dropdown-item {
+    color: var(--text-secondary);
+    font-family: var(--font-primary);
+    font-weight: 400;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: var(--surface-secondary);
+    color: var(--text-primary);
+}
+
+/* Typography Utilities */
+.font-primary { font-family: var(--font-primary); }
+.font-logo { font-family: var(--font-logo); }
+
+.text-logo {
+    color: var(--text-accent);
+    font-family: var(--font-logo);
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 28px;
+    text-transform: uppercase;
+}
+
+.text-body {
+    font-family: var(--font-primary);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.text-body-bold {
+    font-family: var(--font-primary);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 28px;
+}
+
+/* Input Styles */
+.input-primary {
+    background-color: transparent;
+    color: var(--text-primary);
+    font-family: var(--font-primary);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 20px;
+    outline: none;
+    border: none;
+    width: 100%;
+}
+
+.input-primary::placeholder {
+    color: var(--text-secondary);
+}
+
+/* Backdrop Filter Utilities */
+.backdrop-blur-menu {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+@supports not (backdrop-filter: blur(10px)) {
+    .backdrop-blur-menu {
+        background: rgba(18, 18, 18, 0.8) !important;
+    }
+}
+
+/* Legacy Support Classes (keeping for backward compatibility) */
+.logo-color { color: var(--logo-color); }
+.dark-primary { background-color: var(--dark-primary); }
+.dark-secondary { background-color: var(--dark-secondary); }
+.default-background-dark { background-color: var(--default-background-dark); }

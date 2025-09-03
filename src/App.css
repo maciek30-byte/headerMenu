@@ -1,0 +1,15 @@
+/* App-level styles */
+.app {
+  min-height: 100vh;
+  background-color: var(--default-background-dark);
+}
+
+/* Ensure all children inherit the primary font by default */
+* {
+  font-family: var(--font-primary);
+}
+
+/* Override for specific elements that should use the logo font */
+.logo, .brand {
+  font-family: var(--font-logo);
+}
